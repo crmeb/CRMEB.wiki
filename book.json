@@ -1,0 +1,12 @@
+{
+    "plugins": [
+        "highlight",
+        "ad",
+        "sql-table",
+        "copyright",
+        "copy-code",
+        "comment",
+        "flow",
+        "image-zoom"
+    ]
+}
